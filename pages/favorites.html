@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#faf7f2">
+        <meta name="description" content="Персональная галерея Абазбека Апиева. Авторская живопись, биография, выставки и контакты художника.">
+        <title>Избранное — Abazbek Apiev</title>
+        <script src="../js/theme.js"></script>
+        <link rel="stylesheet" href="../css/style.css">
+        <script src="../js/data.js" defer></script>
+        <script src="../js/i18n.js" defer></script>
+        <script src="../js/app.js" defer></script>
+        <link rel="icon" href="../images/mark.svg">
+    </head>
+    <body data-page="favorites">
+        <a class="skip-link" href="#main" data-i18n="skip">Перейти к содержанию</a>
+        <header id="header" class="site-header">
+            <div class="header-inner">
+                <a class="wordmark" href="../index.html" aria-label="Abazbek Apiev — Главная"><span data-i18n="artistName">Абазбек Апиев</span>
+                </a>
+                <button type="button" class="menu-button" aria-label="Меню" aria-expanded="false" aria-controls="navigation" data-aria-label="menu">
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav id="navigation" class="navigation" aria-label="Меню" data-aria-label="menu">
+                    <a href="../index.html" data-i18n="home">Главная</a>
+                    <a href="about.html" data-i18n="about">О художнике</a>
+                    <a href="../index.html#gallery" data-i18n="gallery">Галерея</a>
+                    <a href="archive.html" data-i18n="soldArchive">Архив продаж</a>
+                    <a href="../index.html#process" data-i18n="process">Как купить</a>
+                    <a href="../index.html#contacts" data-i18n="contacts">Контакты</a>
+                    <a class="wa-link mobile-wa" href="https://wa.me/996553400684" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 11.7a9.5 9.5 0 0 1-14 8.4L2 21.6l1.4-5.3a9.5 9.5 0 1 1 18.1-4.6Z"/><path fill="currentColor" stroke="none" d="M8.4 6.6c-.5 0-1.9 1.2-1.7 2.9.4 3.2 4.7 7.6 8.1 7.7 1.7.1 2.8-1.3 2.7-2.4 0-.4-2.7-1.6-3-1.5-.4.1-1 1.2-1.4 1.2-.8-.2-3.4-2.2-3.7-3.6-.1-.3.9-1 1-1.4.1-.5-.9-2.8-1.2-2.9z"/></svg>WhatsApp</a>
+                </nav>
+                <div class="header-tools">
+                    <a class="saved-link" href="../pages/favorites.html" aria-label="Избранное" title="Избранное" aria-current="page" data-aria-label="favorites" data-title="favorites">
+                        <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 16.8 2 13.6 2 8.5c0-5.6 6.8-7.4 10-2.8 3.2-4.6 10-2.8 10 2.8 0 5.1-5 8.3-10 12.5Z"/></svg>
+                        <span id="favorite-count">0</span>
+                    </a>
+                    <button type="button" class="theme-toggle" aria-label="Включить светлую тему" title="Включить светлую тему">
+                        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="12" cy="12" r="4.5"/>
+                            <path d="M12 1.5V4m0 16v2.5M1.5 12H4m16 0h2.5M4.6 4.6l1.8 1.8m11.2 11.2 1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/>
+                        </svg>
+                        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M20.8 14a9.2 9.2 0 0 1-10.9-11A9.4 9.4 0 1 0 20.8 14Z"/>
+                        </svg>
+                    </button>
+                    <details class="language-picker">
+                        <summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.4" ry="9.5"/><path d="M3 12h18"/></svg><span>RU</span></summary>
+                        <div class="languages">
+                        <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+                        <button type="button" data-lang="kg" aria-pressed="false">KG</button>
+                        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+                        </div>
+                    </details>
+                    <a class="wa-link top-wa" href="https://wa.me/996553400684" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 11.7a9.5 9.5 0 0 1-14 8.4L2 21.6l1.4-5.3a9.5 9.5 0 1 1 18.1-4.6Z"/><path fill="currentColor" stroke="none" d="M8.4 6.6c-.5 0-1.9 1.2-1.7 2.9.4 3.2 4.7 7.6 8.1 7.7 1.7.1 2.8-1.3 2.7-2.4 0-.4-2.7-1.6-3-1.5-.4.1-1 1.2-1.4 1.2-.8-.2-3.4-2.2-3.7-3.6-.1-.3.9-1 1-1.4.1-.5-.9-2.8-1.2-2.9z"/></svg>WhatsApp</a>
+                </div>
+            </div>
+        </header>
+        <main id="main" tabindex="-1">
+            <section class="page-heading wrap">
+                <h1 data-i18n="favorites">Избранное</h1>
+                <p data-i18n="favoritesIntro">Сохраните картины, к которым хотите вернуться. Список хранится в этом браузере.</p>
+            </section>
+            <section class="wrap catalog-section">
+                <div class="filterbar">
+                    <label class="search-field">
+                        <span class="sr-only" data-i18n="search">Поиск по названию или году</span>
+                        <input id="search" type="search" placeholder="Поиск по названию или году" value="" data-placeholder="search">
+                    </label>
+                    <label>
+                        <span class="sr-only" data-i18n="category">Категория</span>
+                        <select id="category">
+                            <option value="" data-i18n="allCategories">Все категории</option>
+                            <option value="portrait" data-i18n="portrait">Портрет</option>
+                            <option value="historical" data-i18n="historical">Историческая композиция</option>
+                            <option value="painting" data-i18n="painting">Живопись</option>
+                        </select>
+                    </label>
+                    <label>
+                        <span class="sr-only" data-i18n="year">Год</span>
+                        <select id="sort">
+                            <option value="newest" selected data-i18n="newest">Сначала новые</option>
+                            <option value="low" data-i18n="cheaper">Сначала дешевле</option>
+                            <option value="high" data-i18n="pricier">Сначала дороже</option>
+                            <option value="oldest" data-i18n="oldest">Сначала ранние</option>
+                        </select>
+                    </label>
+                </div>
+                <div class="results-bar">
+                    <p id="result-count" role="status" aria-live="polite"></p>
+                    <button type="button" class="text-link reset" id="reset" data-i18n="reset">Сбросить фильтры</button>
+                </div>
+                <div id="catalog-results">
+                    <div class="empty-state">
+                        <p data-i18n="favoritesEmpty">Вы ещё не добавили ни одной картины.</p>
+                        <a class="button button-dark" href="../pages/gallery.html" data-i18n="explore">Смотреть галерею</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer id="footer" class="site-footer">
+            <div class="footer-bottom wrap">
+                <a href="../index.html#hero">© 2026 Abazbek Apiev</a>
+                <span data-i18n="rights">Изображения принадлежат автору.</span>
+            </div>
+        </footer>
+        <noscript>Для переключения языка, поиска и избранного нужен JavaScript.</noscript>
+    </body>
+</html>

@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#faf7f2">
+        <meta name="description" content="Персональная галерея Абазбека Апиева. Авторская живопись, биография, выставки и контакты художника.">
+        <title>Картина — Abazbek Apiev</title>
+        <script src="../js/theme.js"></script>
+        <link rel="stylesheet" href="../css/style.css">
+        <script src="../js/data.js" defer></script>
+        <script src="../js/i18n.js" defer></script>
+        <script src="../js/app.js" defer></script>
+        <link rel="icon" href="../images/mark.svg">
+    </head>
+    <body data-page="artwork">
+        <a class="skip-link" href="#main" data-i18n="skip">Перейти к содержанию</a>
+        <header id="header" class="site-header">
+            <div class="header-inner">
+                <a class="wordmark" href="../index.html" aria-label="Abazbek Apiev — Главная"><span data-i18n="artistName">Абазбек Апиев</span>
+                </a>
+                <button type="button" class="menu-button" aria-label="Меню" aria-expanded="false" aria-controls="navigation" data-aria-label="menu">
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav id="navigation" class="navigation" aria-label="Меню" data-aria-label="menu">
+                    <a href="../index.html" data-i18n="home">Главная</a>
+                    <a href="about.html" data-i18n="about">О художнике</a>
+                    <a href="../index.html#gallery" data-i18n="gallery">Галерея</a>
+                    <a href="archive.html" data-i18n="soldArchive">Архив продаж</a>
+                    <a href="../index.html#process" data-i18n="process">Как купить</a>
+                    <a href="../index.html#contacts" data-i18n="contacts">Контакты</a>
+                    <a class="wa-link mobile-wa" href="https://wa.me/996553400684" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 11.7a9.5 9.5 0 0 1-14 8.4L2 21.6l1.4-5.3a9.5 9.5 0 1 1 18.1-4.6Z"/><path fill="currentColor" stroke="none" d="M8.4 6.6c-.5 0-1.9 1.2-1.7 2.9.4 3.2 4.7 7.6 8.1 7.7 1.7.1 2.8-1.3 2.7-2.4 0-.4-2.7-1.6-3-1.5-.4.1-1 1.2-1.4 1.2-.8-.2-3.4-2.2-3.7-3.6-.1-.3.9-1 1-1.4.1-.5-.9-2.8-1.2-2.9z"/></svg>WhatsApp</a>
+                </nav>
+                <div class="header-tools">
+                    <a class="saved-link" href="../pages/favorites.html" aria-label="Избранное" title="Избранное" data-aria-label="favorites" data-title="favorites">
+                        <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 16.8 2 13.6 2 8.5c0-5.6 6.8-7.4 10-2.8 3.2-4.6 10-2.8 10 2.8 0 5.1-5 8.3-10 12.5Z"/></svg>
+                        <span id="favorite-count">0</span>
+                    </a>
+                    <button type="button" class="theme-toggle" aria-label="Включить светлую тему" title="Включить светлую тему">
+                        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="12" cy="12" r="4.5"/>
+                            <path d="M12 1.5V4m0 16v2.5M1.5 12H4m16 0h2.5M4.6 4.6l1.8 1.8m11.2 11.2 1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/>
+                        </svg>
+                        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M20.8 14a9.2 9.2 0 0 1-10.9-11A9.4 9.4 0 1 0 20.8 14Z"/>
+                        </svg>
+                    </button>
+                    <details class="language-picker">
+                        <summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.4" ry="9.5"/><path d="M3 12h18"/></svg><span>RU</span></summary>
+                        <div class="languages">
+                        <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+                        <button type="button" data-lang="kg" aria-pressed="false">KG</button>
+                        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+                        </div>
+                    </details>
+                    <a class="wa-link top-wa" href="https://wa.me/996553400684" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 11.7a9.5 9.5 0 0 1-14 8.4L2 21.6l1.4-5.3a9.5 9.5 0 1 1 18.1-4.6Z"/><path fill="currentColor" stroke="none" d="M8.4 6.6c-.5 0-1.9 1.2-1.7 2.9.4 3.2 4.7 7.6 8.1 7.7 1.7.1 2.8-1.3 2.7-2.4 0-.4-2.7-1.6-3-1.5-.4.1-1 1.2-1.4 1.2-.8-.2-3.4-2.2-3.7-3.6-.1-.3.9-1 1-1.4.1-.5-.9-2.8-1.2-2.9z"/></svg>WhatsApp</a>
+                </div>
+            </div>
+        </header>
+        <main id="main" tabindex="-1">
+            <h1 class="sr-only" data-i18n="artwork">Картина</h1>
+            <article id="work-1">
+                <section class="wrap detail-section">
+                    <a href="../pages/gallery.html" class="text-link breadcrumb" data-i18n="backGallery">К галерее</a>
+                    <div class="detail-grid">
+                        <div>
+                            <div class="detail-image">
+                                <button type="button" aria-label="Полноэкранный просмотр" data-aria-label="zoom" class="zoom">
+                                    <img src="../images/artwork-01.png" alt="Кузнец">
+                                    <span class="zoom-hint" data-i18n="zoom">Полноэкранный просмотр</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="detail-copy">
+                            <div class="eyebrow dark-eyebrow" data-i18n="artistName">Абазбек Апиев</div>
+                            <h2 class="work-title">Кузнец</h2>
+                            <p class="detail-year">2026 · Холст, масло</p>
+                            <dl class="specs">
+                                <div>
+                                    <dt data-i18n="year">Год</dt>
+                                    <dd>2026</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="material">Материал</dt>
+                                    <dd data-i18n="technique">Холст, масло</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="size">Размер</dt>
+                                    <dd>90 × 70 см</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="category">Категория</dt>
+                                    <dd data-i18n="portrait">Портрет</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="status">Статус</dt>
+                                    <dd data-i18n="unconfirmed">Наличие по запросу</dd>
+                                </div>
+                                <div class="price-row">
+                                    <dt data-i18n="cost">Цена</dt>
+                                    <dd>≈ $1,200</dd>
+                                </div>
+                            </dl>
+                            <div class="detail-actions">
+                                <a class="button button-dark" href="../pages/contacts.html?id=1#contact-form" data-i18n="inquire">Приобрести картину</a>
+                                <button type="button" class="favorite-button " data-favorite="1" aria-label="Добавить в избранное" aria-pressed="false" title="Добавить в избранное" data-aria-label="save" data-title="save">
+                                    <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 16.8 2 13.6 2 8.5c0-5.6 6.8-7.4 10-2.8 3.2-4.6 10-2.8 10 2.8 0 5.1-5 8.3-10 12.5Z"/></svg>
+                                </button>
+                            </div>
+                            <a class="text-link commission" href="contacts.html?order=custom" data-i18n="bespoke">Обсудить индивидуальный заказ</a>
+                            <div class="story">
+                                <h2 data-i18n="story">Как создавалась картина</h2>
+                                <small class="story-caption" data-i18n="storyCaption">Пример текста</small>
+                                <p>Всё началось с небольшого наброска. Позже я вернулся к нему, чтобы перенести замысел на холст.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </article>
+            <article id="work-2">
+                <section class="wrap detail-section">
+                    <a href="../pages/gallery.html" class="text-link breadcrumb" data-i18n="backGallery">К галерее</a>
+                    <div class="detail-grid">
+                        <div>
+                            <div class="detail-image">
+                                <button type="button" aria-label="Полноэкранный просмотр" data-aria-label="zoom" class="zoom">
+                                    <img src="../images/artwork-02.png" alt="«Ак Кеме» — портрет Чингиза Айтматова">
+                                    <span class="zoom-hint" data-i18n="zoom">Полноэкранный просмотр</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="detail-copy">
+                            <div class="eyebrow dark-eyebrow" data-i18n="artistName">Абазбек Апиев</div>
+                            <h2 class="work-title">«Ак Кеме» — портрет Чингиза Айтматова</h2>
+                            <p class="detail-year">2015 · Холст, масло</p>
+                            <dl class="specs">
+                                <div>
+                                    <dt data-i18n="year">Год</dt>
+                                    <dd>2015</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="material">Материал</dt>
+                                    <dd data-i18n="technique">Холст, масло</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="size">Размер</dt>
+                                    <dd>90 × 130 см</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="category">Категория</dt>
+                                    <dd data-i18n="portrait">Портрет</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="status">Статус</dt>
+                                    <dd data-i18n="unconfirmed">Наличие по запросу</dd>
+                                </div>
+                                <div class="price-row">
+                                    <dt data-i18n="cost">Цена</dt>
+                                    <dd>≈ $1,800</dd>
+                                </div>
+                            </dl>
+                            <div class="detail-actions">
+                                <a class="button button-dark" href="../pages/contacts.html?id=2#contact-form" data-i18n="inquire">Приобрести картину</a>
+                                <button type="button" class="favorite-button " data-favorite="2" aria-label="Добавить в избранное" aria-pressed="false" title="Добавить в избранное" data-aria-label="save" data-title="save">
+                                    <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 16.8 2 13.6 2 8.5c0-5.6 6.8-7.4 10-2.8 3.2-4.6 10-2.8 10 2.8 0 5.1-5 8.3-10 12.5Z"/></svg>
+                                </button>
+                            </div>
+                            <a class="text-link commission" href="contacts.html?order=custom" data-i18n="bespoke">Обсудить индивидуальный заказ</a>
+                            <div class="story">
+                                <h2 data-i18n="story">Как создавалась картина</h2>
+                                <small class="story-caption" data-i18n="storyCaption">Пример текста</small>
+                                <p>Всё началось с небольшого наброска. Позже я вернулся к нему, чтобы перенести замысел на холст.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </article>
+            <article id="work-3">
+                <section class="wrap detail-section">
+                    <a href="../pages/gallery.html" class="text-link breadcrumb" data-i18n="backGallery">К галерее</a>
+                    <div class="detail-grid">
+                        <div>
+                            <div class="detail-image">
+                                <button type="button" aria-label="Полноэкранный просмотр" data-aria-label="zoom" class="zoom">
+                                    <img src="../images/artwork-03.png" alt="Борьба">
+                                    <span class="zoom-hint" data-i18n="zoom">Полноэкранный просмотр</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="detail-copy">
+                            <div class="eyebrow dark-eyebrow" data-i18n="artistName">Абазбек Апиев</div>
+                            <h2 class="work-title">Борьба</h2>
+                            <p class="detail-year">2020 · Холст, масло</p>
+                            <dl class="specs">
+                                <div>
+                                    <dt data-i18n="year">Год</dt>
+                                    <dd>2020</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="material">Материал</dt>
+                                    <dd data-i18n="technique">Холст, масло</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="size">Размер</dt>
+                                    <dd>90 × 120 см</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="category">Категория</dt>
+                                    <dd data-i18n="historical">Историческая композиция</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="status">Статус</dt>
+                                    <dd data-i18n="unconfirmed">Наличие по запросу</dd>
+                                </div>
+                                <div class="price-row">
+                                    <dt data-i18n="cost">Цена</dt>
+                                    <dd>≈ $1,500</dd>
+                                </div>
+                            </dl>
+                            <div class="detail-actions">
+                                <a class="button button-dark" href="../pages/contacts.html?id=3#contact-form" data-i18n="inquire">Приобрести картину</a>
+                                <button type="button" class="favorite-button " data-favorite="3" aria-label="Добавить в избранное" aria-pressed="false" title="Добавить в избранное" data-aria-label="save" data-title="save">
+                                    <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 16.8 2 13.6 2 8.5c0-5.6 6.8-7.4 10-2.8 3.2-4.6 10-2.8 10 2.8 0 5.1-5 8.3-10 12.5Z"/></svg>
+                                </button>
+                            </div>
+                            <a class="text-link commission" href="contacts.html?order=custom" data-i18n="bespoke">Обсудить индивидуальный заказ</a>
+                            <div class="story">
+                                <h2 data-i18n="story">Как создавалась картина</h2>
+                                <small class="story-caption" data-i18n="storyCaption">Пример текста</small>
+                                <p>Всё началось с небольшого наброска. Позже я вернулся к нему, чтобы перенести замысел на холст.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </article>
+            <article id="work-4">
+                <section class="wrap detail-section">
+                    <a href="../pages/gallery.html" class="text-link breadcrumb" data-i18n="backGallery">К галерее</a>
+                    <div class="detail-grid">
+                        <div>
+                            <div class="detail-image">
+                                <button type="button" aria-label="Полноэкранный просмотр" data-aria-label="zoom" class="zoom">
+                                    <img src="../images/artwork-04.png" alt="Тишина перед бурей">
+                                    <span class="zoom-hint" data-i18n="zoom">Полноэкранный просмотр</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="detail-copy">
+                            <div class="eyebrow dark-eyebrow" data-i18n="artistName">Абазбек Апиев</div>
+                            <h2 class="work-title">Тишина перед бурей</h2>
+                            <p class="detail-year">2025 · Холст, масло</p>
+                            <dl class="specs">
+                                <div>
+                                    <dt data-i18n="year">Год</dt>
+                                    <dd>2025</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="material">Материал</dt>
+                                    <dd data-i18n="technique">Холст, масло</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="size">Размер</dt>
+                                    <dd>60 × 130 см</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="category">Категория</dt>
+                                    <dd data-i18n="painting">Живопись</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="status">Статус</dt>
+                                    <dd data-i18n="unconfirmed">Наличие по запросу</dd>
+                                </div>
+                                <div class="price-row">
+                                    <dt data-i18n="cost">Цена</dt>
+                                    <dd>≈ $1,100</dd>
+                                </div>
+                            </dl>
+                            <div class="detail-actions">
+                                <a class="button button-dark" href="../pages/contacts.html?id=4#contact-form" data-i18n="inquire">Приобрести картину</a>
+                                <button type="button" class="favorite-button " data-favorite="4" aria-label="Добавить в избранное" aria-pressed="false" title="Добавить в избранное" data-aria-label="save" data-title="save">
+                                    <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 16.8 2 13.6 2 8.5c0-5.6 6.8-7.4 10-2.8 3.2-4.6 10-2.8 10 2.8 0 5.1-5 8.3-10 12.5Z"/></svg>
+                                </button>
+                            </div>
+                            <a class="text-link commission" href="contacts.html?order=custom" data-i18n="bespoke">Обсудить индивидуальный заказ</a>
+                            <div class="story">
+                                <h2 data-i18n="story">Как создавалась картина</h2>
+                                <small class="story-caption" data-i18n="storyCaption">Пример текста</small>
+                                <p>Всё началось с небольшого наброска. Позже я вернулся к нему, чтобы перенести замысел на холст.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </article>
+            <article id="work-5">
+                <section class="wrap detail-section">
+                    <a href="../pages/gallery.html" class="text-link breadcrumb" data-i18n="backGallery">К галерее</a>
+                    <div class="detail-grid">
+                        <div>
+                            <div class="detail-image">
+                                <button type="button" aria-label="Полноэкранный просмотр" data-aria-label="zoom" class="zoom">
+                                    <img src="../images/artwork-05.png" alt="Портрет О. Кутманалиева">
+                                    <span class="zoom-hint" data-i18n="zoom">Полноэкранный просмотр</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="detail-copy">
+                            <div class="eyebrow dark-eyebrow" data-i18n="artistName">Абазбек Апиев</div>
+                            <h2 class="work-title">Портрет О. Кутманалиева</h2>
+                            <p class="detail-year">2017 · Холст, масло</p>
+                            <dl class="specs">
+                                <div>
+                                    <dt data-i18n="year">Год</dt>
+                                    <dd>2017</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="material">Материал</dt>
+                                    <dd data-i18n="technique">Холст, масло</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="size">Размер</dt>
+                                    <dd>65 × 90 см</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="category">Категория</dt>
+                                    <dd data-i18n="portrait">Портрет</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="status">Статус</dt>
+                                    <dd data-i18n="unconfirmed">Наличие по запросу</dd>
+                                </div>
+                                <div class="price-row">
+                                    <dt data-i18n="cost">Цена</dt>
+                                    <dd>≈ $950</dd>
+                                </div>
+                            </dl>
+                            <div class="detail-actions">
+                                <a class="button button-dark" href="../pages/contacts.html?id=5#contact-form" data-i18n="inquire">Приобрести картину</a>
+                                <button type="button" class="favorite-button " data-favorite="5" aria-label="Добавить в избранное" aria-pressed="false" title="Добавить в избранное" data-aria-label="save" data-title="save">
+                                    <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 16.8 2 13.6 2 8.5c0-5.6 6.8-7.4 10-2.8 3.2-4.6 10-2.8 10 2.8 0 5.1-5 8.3-10 12.5Z"/></svg>
+                                </button>
+                            </div>
+                            <a class="text-link commission" href="contacts.html?order=custom" data-i18n="bespoke">Обсудить индивидуальный заказ</a>
+                            <div class="story">
+                                <h2 data-i18n="story">Как создавалась картина</h2>
+                                <small class="story-caption" data-i18n="storyCaption">Пример текста</small>
+                                <p>Всё началось с небольшого наброска. Позже я вернулся к нему, чтобы перенести замысел на холст.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </article>
+            <article id="work-6">
+                <section class="wrap detail-section">
+                    <a href="../pages/gallery.html" class="text-link breadcrumb" data-i18n="backGallery">К галерее</a>
+                    <div class="detail-grid">
+                        <div>
+                            <div class="detail-image">
+                                <button type="button" aria-label="Полноэкранный просмотр" data-aria-label="zoom" class="zoom">
+                                    <img src="../images/artwork-06.png" alt="Жамбы атуу">
+                                    <span class="zoom-hint" data-i18n="zoom">Полноэкранный просмотр</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="detail-copy">
+                            <div class="eyebrow dark-eyebrow" data-i18n="artistName">Абазбек Апиев</div>
+                            <h2 class="work-title">Жамбы атуу</h2>
+                            <p class="detail-year">2022 · Холст, масло</p>
+                            <dl class="specs">
+                                <div>
+                                    <dt data-i18n="year">Год</dt>
+                                    <dd>2022</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="material">Материал</dt>
+                                    <dd data-i18n="technique">Холст, масло</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="size">Размер</dt>
+                                    <dd>90 × 130 см</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="category">Категория</dt>
+                                    <dd data-i18n="historical">Историческая композиция</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="status">Статус</dt>
+                                    <dd data-i18n="unconfirmed">Наличие по запросу</dd>
+                                </div>
+                                <div class="price-row">
+                                    <dt data-i18n="cost">Цена</dt>
+                                    <dd>≈ $1,700</dd>
+                                </div>
+                            </dl>
+                            <div class="detail-actions">
+                                <a class="button button-dark" href="../pages/contacts.html?id=6#contact-form" data-i18n="inquire">Приобрести картину</a>
+                                <button type="button" class="favorite-button " data-favorite="6" aria-label="Добавить в избранное" aria-pressed="false" title="Добавить в избранное" data-aria-label="save" data-title="save">
+                                    <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 16.8 2 13.6 2 8.5c0-5.6 6.8-7.4 10-2.8 3.2-4.6 10-2.8 10 2.8 0 5.1-5 8.3-10 12.5Z"/></svg>
+                                </button>
+                            </div>
+                            <a class="text-link commission" href="contacts.html?order=custom" data-i18n="bespoke">Обсудить индивидуальный заказ</a>
+                            <div class="story">
+                                <h2 data-i18n="story">Как создавалась картина</h2>
+                                <small class="story-caption" data-i18n="storyCaption">Пример текста</small>
+                                <p>Всё началось с небольшого наброска. Позже я вернулся к нему, чтобы перенести замысел на холст.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </article>
+            <article id="work-7">
+                <section class="wrap detail-section">
+                    <a href="../pages/gallery.html" class="text-link breadcrumb" data-i18n="backGallery">К галерее</a>
+                    <div class="detail-grid">
+                        <div>
+                            <div class="detail-image">
+                                <button type="button" aria-label="Полноэкранный просмотр" data-aria-label="zoom" class="zoom">
+                                    <img src="../images/artwork-07.png" alt="«Аманат» — портрет Ж. Абдрахманова">
+                                    <span class="zoom-hint" data-i18n="zoom">Полноэкранный просмотр</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="detail-copy">
+                            <div class="eyebrow dark-eyebrow" data-i18n="artistName">Абазбек Апиев</div>
+                            <h2 class="work-title">«Аманат» — портрет Ж. Абдрахманова</h2>
+                            <p class="detail-year">2024 · Холст, масло</p>
+                            <dl class="specs">
+                                <div>
+                                    <dt data-i18n="year">Год</dt>
+                                    <dd>2024</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="material">Материал</dt>
+                                    <dd data-i18n="technique">Холст, масло</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="size">Размер</dt>
+                                    <dd>110 × 150 см</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="category">Категория</dt>
+                                    <dd data-i18n="portrait">Портрет</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="status">Статус</dt>
+                                    <dd data-i18n="unconfirmed">Наличие по запросу</dd>
+                                </div>
+                                <div class="price-row">
+                                    <dt data-i18n="cost">Цена</dt>
+                                    <dd>≈ $2,200</dd>
+                                </div>
+                            </dl>
+                            <div class="detail-actions">
+                                <a class="button button-dark" href="../pages/contacts.html?id=7#contact-form" data-i18n="inquire">Приобрести картину</a>
+                                <button type="button" class="favorite-button " data-favorite="7" aria-label="Добавить в избранное" aria-pressed="false" title="Добавить в избранное" data-aria-label="save" data-title="save">
+                                    <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 16.8 2 13.6 2 8.5c0-5.6 6.8-7.4 10-2.8 3.2-4.6 10-2.8 10 2.8 0 5.1-5 8.3-10 12.5Z"/></svg>
+                                </button>
+                            </div>
+                            <a class="text-link commission" href="contacts.html?order=custom" data-i18n="bespoke">Обсудить индивидуальный заказ</a>
+                            <div class="story">
+                                <h2 data-i18n="story">Как создавалась картина</h2>
+                                <small class="story-caption" data-i18n="storyCaption">Пример текста</small>
+                                <p>Всё началось с небольшого наброска. Позже я вернулся к нему, чтобы перенести замысел на холст.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </article>
+            <article id="work-8">
+                <section class="wrap detail-section">
+                    <a href="../pages/gallery.html" class="text-link breadcrumb" data-i18n="backGallery">К галерее</a>
+                    <div class="detail-grid">
+                        <div>
+                            <div class="detail-image">
+                                <button type="button" aria-label="Полноэкранный просмотр" data-aria-label="zoom" class="zoom">
+                                    <img src="../images/artwork-08.png" alt="Читающий">
+                                    <span class="zoom-hint" data-i18n="zoom">Полноэкранный просмотр</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="detail-copy">
+                            <div class="eyebrow dark-eyebrow" data-i18n="artistName">Абазбек Апиев</div>
+                            <h2 class="work-title">Читающий</h2>
+                            <p class="detail-year">2018 · Холст, масло</p>
+                            <dl class="specs">
+                                <div>
+                                    <dt data-i18n="year">Год</dt>
+                                    <dd>2018</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="material">Материал</dt>
+                                    <dd data-i18n="technique">Холст, масло</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="size">Размер</dt>
+                                    <dd>90 × 90 см</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="category">Категория</dt>
+                                    <dd data-i18n="portrait">Портрет</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="status">Статус</dt>
+                                    <dd data-i18n="unconfirmed">Наличие по запросу</dd>
+                                </div>
+                                <div class="price-row">
+                                    <dt data-i18n="cost">Цена</dt>
+                                    <dd>≈ $1,000</dd>
+                                </div>
+                            </dl>
+                            <div class="detail-actions">
+                                <a class="button button-dark" href="../pages/contacts.html?id=8#contact-form" data-i18n="inquire">Приобрести картину</a>
+                                <button type="button" class="favorite-button " data-favorite="8" aria-label="Добавить в избранное" aria-pressed="false" title="Добавить в избранное" data-aria-label="save" data-title="save">
+                                    <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 16.8 2 13.6 2 8.5c0-5.6 6.8-7.4 10-2.8 3.2-4.6 10-2.8 10 2.8 0 5.1-5 8.3-10 12.5Z"/></svg>
+                                </button>
+                            </div>
+                            <a class="text-link commission" href="contacts.html?order=custom" data-i18n="bespoke">Обсудить индивидуальный заказ</a>
+                            <div class="story">
+                                <h2 data-i18n="story">Как создавалась картина</h2>
+                                <small class="story-caption" data-i18n="storyCaption">Пример текста</small>
+                                <p>Всё началось с небольшого наброска. Позже я вернулся к нему, чтобы перенести замысел на холст.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </article>
+            <section class="section wrap">
+                <div class="section-head">
+                    <h2 data-i18n="related">Другие произведения</h2>
+                    <a class="text-link" href="../pages/gallery.html" data-i18n="viewAll">Весь каталог</a>
+                </div>
+                <div class="art-grid">
+                    <article class="art-card">
+                        <div class="art-image">
+                            <a href="../pages/artwork.html?id=1#work-1">
+                                <img src="../images/artwork-01.png" alt="Кузнец" loading="lazy" decoding="async">
+                            </a>
+                            <button type="button" class="favorite-button " data-favorite="1" aria-label="Добавить в избранное" aria-pressed="false" title="Добавить в избранное" data-aria-label="save" data-title="save">
+                                <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 16.8 2 13.6 2 8.5c0-5.6 6.8-7.4 10-2.8 3.2-4.6 10-2.8 10 2.8 0 5.1-5 8.3-10 12.5Z"/></svg>
+                            </button>
+                        </div>
+                        <div class="art-info">
+                            <div class="art-meta">
+                                <span>2026 · Холст, масло</span>
+                                <span class="status unconfirmed" data-i18n="unconfirmed">Наличие по запросу</span>
+                            </div>
+                            <h3>
+                                <a href="../pages/artwork.html?id=1#work-1">Кузнец</a>
+                            </h3>
+                            <p>90 × 70 см</p>
+                            <div class="work-price">Цена · $1,200</div>
+                        </div>
+                    </article>
+                    <article class="art-card">
+                        <div class="art-image">
+                            <a href="../pages/artwork.html?id=2#work-2">
+                                <img src="../images/artwork-02.png" alt="«Ак Кеме» — портрет Чингиза Айтматова" loading="lazy" decoding="async">
+                            </a>
+                            <button type="button" class="favorite-button " data-favorite="2" aria-label="Добавить в избранное" aria-pressed="false" title="Добавить в избранное" data-aria-label="save" data-title="save">
+                                <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 16.8 2 13.6 2 8.5c0-5.6 6.8-7.4 10-2.8 3.2-4.6 10-2.8 10 2.8 0 5.1-5 8.3-10 12.5Z"/></svg>
+                            </button>
+                        </div>
+                        <div class="art-info">
+                            <div class="art-meta">
+                                <span>2015 · Холст, масло</span>
+                                <span class="status unconfirmed" data-i18n="unconfirmed">Наличие по запросу</span>
+                            </div>
+                            <h3>
+                                <a href="../pages/artwork.html?id=2#work-2">«Ак Кеме» — портрет Чингиза Айтматова</a>
+                            </h3>
+                            <p>90 × 130 см</p>
+                            <div class="work-price">Цена · $1,800</div>
+                        </div>
+                    </article>
+                    <article class="art-card">
+                        <div class="art-image">
+                            <a href="../pages/artwork.html?id=3#work-3">
+                                <img src="../images/artwork-03.png" alt="Борьба" loading="lazy" decoding="async">
+                            </a>
+                            <button type="button" class="favorite-button " data-favorite="3" aria-label="Добавить в избранное" aria-pressed="false" title="Добавить в избранное" data-aria-label="save" data-title="save">
+                                <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 16.8 2 13.6 2 8.5c0-5.6 6.8-7.4 10-2.8 3.2-4.6 10-2.8 10 2.8 0 5.1-5 8.3-10 12.5Z"/></svg>
+                            </button>
+                        </div>
+                        <div class="art-info">
+                            <div class="art-meta">
+                                <span>2020 · Холст, масло</span>
+                                <span class="status unconfirmed" data-i18n="unconfirmed">Наличие по запросу</span>
+                            </div>
+                            <h3>
+                                <a href="../pages/artwork.html?id=3#work-3">Борьба</a>
+                            </h3>
+                            <p>90 × 120 см</p>
+                            <div class="work-price">Цена · $1,500</div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <dialog id="lightbox" aria-label="Читающий">
+                <button id="close-lightbox" type="button" aria-label="Закрыть" data-aria-label="close">×</button>
+                <div class="viewer-stage"><img src="../images/artwork-08.png" alt="Читающий" draggable="false"></div>
+                <div class="viewer-tools">
+                    <button type="button" data-zoom="-1" data-aria-label="zoomOut" aria-label="Уменьшить">−</button>
+                    <button type="button" data-zoom="0" data-aria-label="fit" aria-label="По размеру экрана">100%</button>
+                    <button type="button" data-zoom="1" data-aria-label="zoomIn" aria-label="Увеличить">+</button>
+                </div>
+            </dialog>
+            <section class="page-heading wrap" id="missing" hidden>
+                <h2 data-i18n="missing">Картина не найдена</h2>
+                <a href="gallery.html" data-i18n="backGallery">К галерее</a>
+            </section>
+        </main>
+        <footer id="footer" class="site-footer">
+            <div class="footer-bottom wrap">
+                <a href="../index.html#hero">© 2026 Abazbek Apiev</a>
+                <span data-i18n="rights">Изображения принадлежат автору.</span>
+            </div>
+        </footer>
+        <noscript>Для переключения языка, поиска и избранного нужен JavaScript.</noscript>
+    </body>
+</html>

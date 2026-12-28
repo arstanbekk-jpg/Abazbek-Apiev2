@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#faf7f2">
+        <meta name="description" content="Персональная галерея Абазбека Апиева. Авторская живопись, биография, выставки и контакты художника.">
+        <title>Главная — Abazbek Apiev</title>
+        <script src="js/theme.js"></script>
+        <link rel="stylesheet" href="css/style.css">
+        <script src="js/data.js" defer></script>
+        <script src="js/i18n.js" defer></script>
+        <script src="js/app.js" defer></script>
+        <link rel="icon" href="./images/mark.svg">
+    </head>
+    <body data-page="home">
+        <a class="skip-link" href="#main" data-i18n="skip">Перейти к содержанию</a>
+        <header id="header" class="site-header">
+            <div class="header-inner">
+                <a class="wordmark" href="./index.html" aria-label="Abazbek Apiev — Главная"><span data-i18n="artistName">Абазбек Апиев</span>
+                </a>
+                <button type="button" class="menu-button" aria-label="Меню" aria-expanded="false" aria-controls="navigation" data-aria-label="menu">
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav id="navigation" class="navigation" aria-label="Меню" data-aria-label="menu">
+                    <a href="#hero" data-i18n="home">Главная</a>
+                    <a href="pages/about.html" data-i18n="about">О художнике</a>
+                    <a href="#gallery" data-i18n="gallery">Галерея</a>
+                    <a href="pages/archive.html" data-i18n="soldArchive">Архив продаж</a>
+                    <a href="#process" data-i18n="process">Как купить</a>
+                    <a href="#contacts" data-i18n="contacts">Контакты</a>
+                    <a class="wa-link mobile-wa" href="https://wa.me/996553400684" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 11.7a9.5 9.5 0 0 1-14 8.4L2 21.6l1.4-5.3a9.5 9.5 0 1 1 18.1-4.6Z"/><path fill="currentColor" stroke="none" d="M8.4 6.6c-.5 0-1.9 1.2-1.7 2.9.4 3.2 4.7 7.6 8.1 7.7 1.7.1 2.8-1.3 2.7-2.4 0-.4-2.7-1.6-3-1.5-.4.1-1 1.2-1.4 1.2-.8-.2-3.4-2.2-3.7-3.6-.1-.3.9-1 1-1.4.1-.5-.9-2.8-1.2-2.9z"/></svg>WhatsApp</a>
+                </nav>
+                <div class="header-tools">
+                    <a class="saved-link" href="./pages/favorites.html" aria-label="Избранное" title="Избранное" data-aria-label="favorites" data-title="favorites">
+                        <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 16.8 2 13.6 2 8.5c0-5.6 6.8-7.4 10-2.8 3.2-4.6 10-2.8 10 2.8 0 5.1-5 8.3-10 12.5Z"/></svg>
+                        <span id="favorite-count">0</span>
+                    </a>
+                    <button type="button" class="theme-toggle" aria-label="Включить светлую тему" title="Включить светлую тему">
+                        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="12" cy="12" r="4.5"/>
+                            <path d="M12 1.5V4m0 16v2.5M1.5 12H4m16 0h2.5M4.6 4.6l1.8 1.8m11.2 11.2 1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/>
+                        </svg>
+                        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M20.8 14a9.2 9.2 0 0 1-10.9-11A9.4 9.4 0 1 0 20.8 14Z"/>
+                        </svg>
+                    </button>
+                    <details class="language-picker">
+                        <summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.4" ry="9.5"/><path d="M3 12h18"/></svg><span>RU</span></summary>
+                        <div class="languages">
+                        <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+                        <button type="button" data-lang="kg" aria-pressed="false">KG</button>
+                        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+                        </div>
+                    </details>
+                    <a class="wa-link top-wa" href="https://wa.me/996553400684" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 11.7a9.5 9.5 0 0 1-14 8.4L2 21.6l1.4-5.3a9.5 9.5 0 1 1 18.1-4.6Z"/><path fill="currentColor" stroke="none" d="M8.4 6.6c-.5 0-1.9 1.2-1.7 2.9.4 3.2 4.7 7.6 8.1 7.7 1.7.1 2.8-1.3 2.7-2.4 0-.4-2.7-1.6-3-1.5-.4.1-1 1.2-1.4 1.2-.8-.2-3.4-2.2-3.7-3.6-.1-.3.9-1 1-1.4.1-.5-.9-2.8-1.2-2.9z"/></svg>WhatsApp</a>
+                </div>
+            </div>
+        </header>
+        <main id="main" tabindex="-1">
+            <section id="hero" class="hero wrap" data-aria-label="collection" aria-label="Коллекция живописи">
+                <div class="intro">
+                    <div class="seal"><span data-i18n="originals">Авторская живопись • Кыргызстан</span></div>
+                    <h1 data-i18n="headline">Каждая картина — это история, прожитая на холсте</h1>
+                    <p data-i18n="welcome">Портреты и исторические сцены Абазбека Апиева. Откройте для себя Кыргызстан через лица людей, их характеры и традиции.</p>
+                    <div class="actions">
+                        <a href="#gallery" class="button primary"><span data-i18n="browse">Смотреть каталог</span></a>
+                        <a class="button outline" href="https://wa.me/996553400684" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 11.7a9.5 9.5 0 0 1-14 8.4L2 21.6l1.4-5.3a9.5 9.5 0 1 1 18.1-4.6Z"/><path fill="currentColor" stroke="none" d="M8.4 6.6c-.5 0-1.9 1.2-1.7 2.9.4 3.2 4.7 7.6 8.1 7.7 1.7.1 2.8-1.3 2.7-2.4 0-.4-2.7-1.6-3-1.5-.4.1-1 1.2-1.4 1.2-.8-.2-3.4-2.2-3.7-3.6-.1-.3.9-1 1-1.4.1-.5-.9-2.8-1.2-2.9z"/></svg><span data-i18n="wa">Написать в WhatsApp</span></a>
+                    </div>
+                    <div class="facts">
+                        <a href="#gallery"><strong id="art-count">8</strong><span data-i18n="inCatalog">Работ в галерее</span></a>
+                        <a href="pages/about.html#exhibitions"><strong id="show-count">10</strong><span data-i18n="shows">Выставок</span></a>
+                        <a href="pages/about.html"><strong data-i18n="since">С 2009</strong><span data-i18n="unionLabel">В Союзе художников</span></a>
+                    </div>
+                </div>
+                <div class="showcase">
+                    <figure class="mount">
+                        <a class="cover-open" href="pages/artwork.html?id=1#work-1">
+                            <img class="canvas" src="images/artwork-01.png" alt="Кузнец" fetchpriority="high">
+                            <div id="caption" aria-live="polite"><div><strong>Кузнец</strong><span>Холст, масло · 90 × 70 см</span></div><span class="badge" data-i18n="unconfirmed">Наличие по запросу</span></div>
+                        </a>
+                        <div class="slide-controls">
+                                        <button type="button" data-step="-1" aria-label="Предыдущая картина" data-aria-label="previous" data-title="previous" title="Предыдущая картина"><svg class="arrow" viewBox="0 0 26 24" aria-hidden="true"><path d="M2 12h22m-8-8 8 8-8 8"/></svg></button>
+                                        <button type="button" data-step="1" aria-label="Следующая картина" data-aria-label="next" data-title="next" title="Следующая картина"><svg class="arrow" viewBox="0 0 26 24" aria-hidden="true"><path d="M2 12h22m-8-8 8 8-8 8"/></svg></button>
+                                        <span id="position"></span>
+                                    </div>
+                    </figure>
+                    <div class="film"></div>
+                </div>
+            </section>
+            <section id="about" class="band">
+                <div class="wrap biography">
+                    <div class="portrait"><figure class="about-portrait">
+                                <img width="960" height="1218" loading="lazy" src="images/artist.png" alt="Абазбек Апиев" data-alt="artistName">
+                            </figure>
+                        <p><span data-i18n="artistName">Абазбек Апиев</span> · <span data-i18n="location">Кыргызстан</span></p>
+                    </div>
+                    <div>
+                        <h2><a href="pages/about.html" data-i18n="about">О художнике</a></h2>
+                        <p class="lead" data-i18n="artistShort">Абазбек Апиев — художник из Кыргызстана, член Союза художников Кыргызской Республики с 2009 года. Работает в области станковой живописи, реализма и импрессионизма.</p>
+                        <a class="button" href="pages/about.html" data-i18n="moreAbout">Биография художника</a>
+                    </div>
+                </div>
+            </section>
+            <section id="gallery" class="wrap catalog-section landing-section"><div class="center-head">
+                <p class="kicker" data-i18n="catalogLabel">Каталог произведений</p>
+                <h2 data-i18n="galleryTitle">Галерея картин</h2>
+                <p data-i18n="catalogIntro">Откройте произведение, чтобы рассмотреть его целиком и узнать подробности.</p>
+            </div>
+                            <div class="filterbar">
+                                <label class="search-field">
+                                    <span class="sr-only" data-i18n="search">Поиск по названию или году</span>
+                                    <input id="search" type="search" placeholder="Поиск по названию или году" value="" data-placeholder="search">
+                                </label>
+                                <label>
+                                    <span class="sr-only" data-i18n="category">Категория</span>
+                                    <select id="category">
+                                        <option value="" data-i18n="allCategories">Все категории</option>
+                                        <option value="portrait" data-i18n="portrait">Портрет</option>
+                                        <option value="historical" data-i18n="historical">Историческая композиция</option>
+                                        <option value="painting" data-i18n="painting">Живопись</option>
+                                    </select>
+                                </label>
+                                <label>
+                                    <span class="sr-only" data-i18n="status">Статус</span>
+                                    <select id="status">
+                                        <option value="" data-i18n="allStatuses">Любой статус</option>
+                                        <option value="available" data-i18n="available">В наличии</option>
+                                        <option value="unconfirmed" data-i18n="unconfirmed">Наличие по запросу</option>
+                                    </select>
+                                </label>
+                                <label>
+                                    <span class="sr-only" data-i18n="year">Год</span>
+                                    <select id="sort">
+                                        <option value="newest" selected data-i18n="newest">Сначала новые</option>
+                                        <option value="low" data-i18n="cheaper">Сначала дешевле</option>
+                            <option value="high" data-i18n="pricier">Сначала дороже</option>
+                            <option value="oldest" data-i18n="oldest">Сначала ранние</option>
+                                    </select>
+                                </label>
+                            </div>
+                            <div class="results-bar">
+                                <p id="result-count" role="status" aria-live="polite"></p>
+                                <button type="button" class="text-link reset" id="reset" data-i18n="reset">Сбросить фильтры</button>
+                            </div>
+                            <div id="catalog-results">
+                                <div class="art-grid">
+                                    <article class="art-card">
+                                        <div class="art-image">
+                                            <a href="pages/artwork.html?id=1#work-1">
+                                                <img src="images/artwork-01.png" alt="Кузнец" loading="lazy" decoding="async">
+                                            </a>
+                                            <button type="button" class="favorite-button " data-favorite="1" aria-label="Добавить в избранное" aria-pressed="false" title="Добавить в избранное" data-aria-label="save" data-title="save">
+                                                <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 16.8 2 13.6 2 8.5c0-5.6 6.8-7.4 10-2.8 3.2-4.6 10-2.8 10 2.8 0 5.1-5 8.3-10 12.5Z"/></svg>
+                                            </button>
+                                        </div>
+                                        <div class="art-info">
+                                            <div class="art-meta">
+                                                <span>2026 · Холст, масло</span>
+                                                <span class="status unconfirmed" data-i18n="unconfirmed">Наличие по запросу</span>
+                                            </div>
+                                            <h3>
+                                                <a href="pages/artwork.html?id=1#work-1">Кузнец</a>
+                                            </h3>
+                                            <p>90 × 70 см</p>
+                                            <div class="work-price">Цена · $1,200</div>
+                                        </div>
+                                    </article>
+                                    <article class="art-card">
+                                        <div class="art-image">
+                                            <a href="pages/artwork.html?id=4#work-4">
+                                                <img src="images/artwork-04.png" alt="Тишина перед бурей" loading="lazy" decoding="async">
+                                            </a>
+                                            <button type="button" class="favorite-button " data-favorite="4" aria-label="Добавить в избранное" aria-pressed="false" title="Добавить в избранное" data-aria-label="save" data-title="save">
+                                                <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 16.8 2 13.6 2 8.5c0-5.6 6.8-7.4 10-2.8 3.2-4.6 10-2.8 10 2.8 0 5.1-5 8.3-10 12.5Z"/></svg>
+                                            </button>
+                                        </div>
+                                        <div class="art-info">
+                                            <div class="art-meta">
+                                                <span>2025 · Холст, масло</span>
+                                                <span class="status unconfirmed" data-i18n="unconfirmed">Наличие по запросу</span>
+                                            </div>
+                                            <h3>
+                                                <a href="pages/artwork.html?id=4#work-4">Тишина перед бурей</a>
+                                            </h3>
+                                            <p>60 × 130 см</p>
+                                            <div class="work-price">Цена · $1,100</div>
+                                        </div>
+                                    </article>
+                                    <article class="art-card">
+                                        <div class="art-image">
+                                            <a href="pages/artwork.html?id=7#work-7">
+                                                <img src="images/artwork-07.png" alt="«Аманат» — портрет Ж. Абдрахманова" loading="lazy" decoding="async">
+                                            </a>
+                                            <button type="button" class="favorite-button " data-favorite="7" aria-label="Добавить в избранное" aria-pressed="false" title="Добавить в избранное" data-aria-label="save" data-title="save">
+                                                <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 16.8 2 13.6 2 8.5c0-5.6 6.8-7.4 10-2.8 3.2-4.6 10-2.8 10 2.8 0 5.1-5 8.3-10 12.5Z"/></svg>
+                                            </button>
+                                        </div>
+                                        <div class="art-info">
+                                            <div class="art-meta">
+                                                <span>2024 · Холст, масло</span>
+                                                <span class="status unconfirmed" data-i18n="unconfirmed">Наличие по запросу</span>
+                                            </div>
+                                            <h3>
+                                                <a href="pages/artwork.html?id=7#work-7">«Аманат» — портрет Ж. Абдрахманова</a>
+                                            </h3>
+                                            <p>110 × 150 см</p>
+                                            <div class="work-price">Цена · $2,200</div>
+                                        </div>
+                                    </article>
+                                    <article class="art-card">
+                                        <div class="art-image">
+                                            <a href="pages/artwork.html?id=6#work-6">
+                                                <img src="images/artwork-06.png" alt="Жамбы атуу" loading="lazy" decoding="async">
+                                            </a>
+                                            <button type="button" class="favorite-button " data-favorite="6" aria-label="Добавить в избранное" aria-pressed="false" title="Добавить в избранное" data-aria-label="save" data-title="save">
+                                                <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 16.8 2 13.6 2 8.5c0-5.6 6.8-7.4 10-2.8 3.2-4.6 10-2.8 10 2.8 0 5.1-5 8.3-10 12.5Z"/></svg>
+                                            </button>
+                                        </div>
+                                        <div class="art-info">
+                                            <div class="art-meta">
+                                                <span>2022 · Холст, масло</span>
+                                                <span class="status unconfirmed" data-i18n="unconfirmed">Наличие по запросу</span>
+                                            </div>
+                                            <h3>
+                                                <a href="pages/artwork.html?id=6#work-6">Жамбы атуу</a>
+                                            </h3>
+                                            <p>90 × 130 см</p>
+                                            <div class="work-price">Цена · $1,700</div>
+                                        </div>
+                                    </article>
+                                    <article class="art-card">
+                                        <div class="art-image">
+                                            <a href="pages/artwork.html?id=3#work-3">
+                                                <img src="images/artwork-03.png" alt="Борьба" loading="lazy" decoding="async">
+                                            </a>
+                                            <button type="button" class="favorite-button " data-favorite="3" aria-label="Добавить в избранное" aria-pressed="false" title="Добавить в избранное" data-aria-label="save" data-title="save">
+                                                <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 16.8 2 13.6 2 8.5c0-5.6 6.8-7.4 10-2.8 3.2-4.6 10-2.8 10 2.8 0 5.1-5 8.3-10 12.5Z"/></svg>
+                                            </button>
+                                        </div>
+                                        <div class="art-info">
+                                            <div class="art-meta">
+                                                <span>2020 · Холст, масло</span>
+                                                <span class="status unconfirmed" data-i18n="unconfirmed">Наличие по запросу</span>
+                                            </div>
+                                            <h3>
+                                                <a href="pages/artwork.html?id=3#work-3">Борьба</a>
+                                            </h3>
+                                            <p>90 × 120 см</p>
+                                            <div class="work-price">Цена · $1,500</div>
+                                        </div>
+                                    </article>
+                                    <article class="art-card">
+                                        <div class="art-image">
+                                            <a href="pages/artwork.html?id=8#work-8">
+                                                <img src="images/artwork-08.png" alt="Читающий" loading="lazy" decoding="async">
+                                            </a>
+                                            <button type="button" class="favorite-button " data-favorite="8" aria-label="Добавить в избранное" aria-pressed="false" title="Добавить в избранное" data-aria-label="save" data-title="save">
+                                                <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 16.8 2 13.6 2 8.5c0-5.6 6.8-7.4 10-2.8 3.2-4.6 10-2.8 10 2.8 0 5.1-5 8.3-10 12.5Z"/></svg>
+                                            </button>
+                                        </div>
+                                        <div class="art-info">
+                                            <div class="art-meta">
+                                                <span>2018 · Холст, масло</span>
+                                                <span class="status unconfirmed" data-i18n="unconfirmed">Наличие по запросу</span>
+                                            </div>
+                                            <h3>
+                                                <a href="pages/artwork.html?id=8#work-8">Читающий</a>
+                                            </h3>
+                                            <p>90 × 90 см</p>
+                                            <div class="work-price">Цена · $1,000</div>
+                                        </div>
+                                    </article>
+                                    <article class="art-card">
+                                        <div class="art-image">
+                                            <a href="pages/artwork.html?id=5#work-5">
+                                                <img src="images/artwork-05.png" alt="Портрет О. Кутманалиева" loading="lazy" decoding="async">
+                                            </a>
+                                            <button type="button" class="favorite-button " data-favorite="5" aria-label="Добавить в избранное" aria-pressed="false" title="Добавить в избранное" data-aria-label="save" data-title="save">
+                                                <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 16.8 2 13.6 2 8.5c0-5.6 6.8-7.4 10-2.8 3.2-4.6 10-2.8 10 2.8 0 5.1-5 8.3-10 12.5Z"/></svg>
+                                            </button>
+                                        </div>
+                                        <div class="art-info">
+                                            <div class="art-meta">
+                                                <span>2017 · Холст, масло</span>
+                                                <span class="status unconfirmed" data-i18n="unconfirmed">Наличие по запросу</span>
+                                            </div>
+                                            <h3>
+                                                <a href="pages/artwork.html?id=5#work-5">Портрет О. Кутманалиева</a>
+                                            </h3>
+                                            <p>65 × 90 см</p>
+                                            <div class="work-price">Цена · $950</div>
+                                        </div>
+                                    </article>
+                                    <article class="art-card">
+                                        <div class="art-image">
+                                            <a href="pages/artwork.html?id=2#work-2">
+                                                <img src="images/artwork-02.png" alt="«Ак Кеме» — портрет Чингиза Айтматова" loading="lazy" decoding="async">
+                                            </a>
+                                            <button type="button" class="favorite-button " data-favorite="2" aria-label="Добавить в избранное" aria-pressed="false" title="Добавить в избранное" data-aria-label="save" data-title="save">
+                                                <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 16.8 2 13.6 2 8.5c0-5.6 6.8-7.4 10-2.8 3.2-4.6 10-2.8 10 2.8 0 5.1-5 8.3-10 12.5Z"/></svg>
+                                            </button>
+                                        </div>
+                                        <div class="art-info">
+                                            <div class="art-meta">
+                                                <span>2015 · Холст, масло</span>
+                                                <span class="status unconfirmed" data-i18n="unconfirmed">Наличие по запросу</span>
+                                            </div>
+                                            <h3>
+                                                <a href="pages/artwork.html?id=2#work-2">«Ак Кеме» — портрет Чингиза Айтматова</a>
+                                            </h3>
+                                            <p>90 × 130 см</p>
+                                            <div class="work-price">Цена · $1,800</div>
+                                        </div>
+                                    </article>
+                                </div>
+                            </div>
+                        </section>
+            <section id="process" class="landing-section wrap">
+                <div class="center-head">
+                    <p class="kicker" data-i18n="buyDirect">Напрямую у художника</p>
+                    <h2 data-i18n="howTitle">Как купить картину</h2>
+                </div>
+                <div class="steps">
+                    <article><span>01</span><h3 data-i18n="step1">Выберите картину</h3><p data-i18n="stepText1">В галерее можно рассмотреть картину вблизи, узнать её размер, год создания и технику.</p></article>
+                    <article><span>02</span><h3 data-i18n="step2">Напишите художнику</h3><p data-i18n="stepText2">Нажмите «Приобрести картину». Укажите имя и телефон, затем выберите WhatsApp или заявку на сайте.</p></article>
+                    <article><span>03</span><h3 data-i18n="step3">Согласуйте условия</h3><p data-i18n="stepText3">Договоритесь с художником о способе оплаты и дате получения. Если нужна доставка, уточните её стоимость.</p></article>
+                    <article><span>04</span><h3 data-i18n="step4">Получите картину</h3><p data-i18n="stepText4">Оплатите работу согласованным способом. Заберите картину лично или закажите доставку в свой город.</p></article>
+                </div>
+                <div class="order-row">
+                    <div><h3 data-i18n="customTitle">Картины на заказ</h3>
+                    <p data-i18n="orderNote">Расскажите, что хотите увидеть на холсте, и укажите желаемый размер. Художник обсудит с вами замысел, сроки и стоимость.</p></div>
+                    <a class="button" href="pages/contacts.html?order=custom" data-i18n="orderAction">Обсудить заказ</a>
+                </div>
+            </section>
+            <section id="contacts">
+                <div class="wrap compact-links">
+                    <h2 data-i18n="contacts">Контакты</h2>
+                        <address><a href="tel:+996553400684">+996 553 400 684</a> <a href="mailto:abazapiev@gmail.com">abazapiev@gmail.com</a> <span data-i18n="location">Кыргызстан</span></address>
+                        <div class="actions"><a class="button" href="https://wa.me/996553400684" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 11.7a9.5 9.5 0 0 1-14 8.4L2 21.6l1.4-5.3a9.5 9.5 0 1 1 18.1-4.6Z"/><path fill="currentColor" stroke="none" d="M8.4 6.6c-.5 0-1.9 1.2-1.7 2.9.4 3.2 4.7 7.6 8.1 7.7 1.7.1 2.8-1.3 2.7-2.4 0-.4-2.7-1.6-3-1.5-.4.1-1 1.2-1.4 1.2-.8-.2-3.4-2.2-3.7-3.6-.1-.3.9-1 1-1.4.1-.5-.9-2.8-1.2-2.9z"/></svg>WhatsApp</a><a class="button outline" href="https://www.instagram.com/abaz_paints/" target="_blank" rel="noopener noreferrer">Instagram</a><a class="button outline" href="pages/contacts.html" data-i18n="formTitle">Заявка на картину</a></div>
+                </div>
+            </section>
+        </main>
+        <footer id="footer" class="site-footer">
+            <div class="footer-bottom wrap">
+                <a href="#hero">© 2026 Abazbek Apiev</a>
+                <span data-i18n="rights">Изображения принадлежат автору.</span>
+            </div>
+        </footer>
+        <noscript>Для переключения языка, поиска и избранного нужен JavaScript.</noscript>
+    </body>
+</html>
